@@ -1,0 +1,6 @@
+{
+  "name": "Neon Brick Breaker",
+  "description": "A modern HTML5 Canvas neon arcade brick-breaker game with multi-strength bricks, power-ups, particle effects, synthesized sound, and high-score tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
